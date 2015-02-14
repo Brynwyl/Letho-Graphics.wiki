@@ -1,1 +1,1 @@
-yay poot stuff here. XD
+yay put stuff here. XD
